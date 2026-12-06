@@ -1,0 +1,1 @@
+- [Vite browser-target compatibility](vite-browser-targets.md) — workspace esbuild overrides can differ from standalone installs; verify both paths after toolchain changes.

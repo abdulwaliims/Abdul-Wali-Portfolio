@@ -1,0 +1,845 @@
+# BUILD A PREMIUM PROFESSIONAL DEVELOPER PORTFOLIO — ABDUL WALI
+
+Act as a senior full-stack developer, professional UI/UX designer, and frontend architect.
+
+Your task is to build a complete, premium-quality, modern, responsive personal portfolio website for me.
+
+This is my real professional portfolio. I will use it for:
+
+- Software Engineering internships.
+- Flutter Developer opportunities.
+- Remote software development jobs.
+- Freelance projects.
+- Networking with developers and companies.
+- Showcasing my academic and personal projects.
+
+IMPORTANT: Do not create a basic student portfolio template. Create a visually impressive, polished, premium developer portfolio that looks professionally designed.
+
+Build the actual working website, not just a design mockup.
+
+---
+
+# 1. PERSONAL INFORMATION
+
+Use the following real information throughout the website.
+
+Full Name: Abdul Wali
+
+Professional Title:
+Software Engineering Student | Flutter Developer | Programmer
+
+University:
+Institute of Management Sciences (IMSciences), Peshawar, Pakistan.
+
+Degree:
+Bachelor of Science in Software Engineering.
+
+Current Semester:
+5th Semester.
+
+Location:
+Peshawar, Pakistan.
+
+GitHub:
+https://github.com/abdulwaliims
+
+LinkedIn:
+https://linkedin.com/in/abdul-wali-40a56b385
+
+Email:
+aw627254@gmail.com
+
+Professional Tagline:
+
+"Turning ideas into practical software solutions."
+
+Professional Introduction:
+
+"I am a Software Engineering student at the Institute of Management Sciences, Peshawar, with a strong interest in mobile application development and software engineering. I work with Flutter, Dart, C++, Python, Java, and SQL. I enjoy building practical applications, solving programming problems, and continuously improving my development skills. I am currently looking for opportunities to learn, collaborate, and contribute to real-world software projects."
+
+Do not invent professional employment experience, clients, awards, or achievements.
+
+---
+
+# 2. REQUIRED TECHNOLOGY STACK
+
+Use exactly this development stack:
+
+- Vite
+- React 18
+- TypeScript
+- Tailwind CSS v3
+- Framer Motion
+- Lucide React
+
+Technical restrictions:
+
+- No Next.js.
+- No server-side rendering.
+- No unnecessary backend.
+- No unnecessary frameworks.
+- No GitHub API.
+- No paid third-party services.
+- No unnecessary dependencies.
+- Use reusable React components.
+- Maintain clean and understandable code.
+
+Use a proper project structure.
+
+Suggested structure:
+
+src/
+  components/
+  sections/
+  data/
+  hooks/
+  assets/
+  App.tsx
+  main.tsx
+  index.css
+
+public/
+  cv/
+  favicon.svg
+
+README.md
+
+---
+
+# 3. PROFESSIONAL DESIGN SYSTEM
+
+Create a premium dark-themed developer portfolio.
+
+Design inspiration:
+Modern developer portfolios, premium SaaS websites, and professional technology landing pages.
+
+Color palette:
+
+- Background: #0a0a0f
+- Primary accent: #6366f1
+- Secondary accent: #22d3ee
+- Main text: #e5e7eb
+- Secondary text: #9ca3af
+- Card background: #11111a
+- Border: rgba(255,255,255,0.08)
+
+Typography:
+
+- Headings: Space Grotesk.
+- Body: Inter.
+- Load through Google Fonts.
+- Include suitable fallback fonts.
+
+Visual requirements:
+
+- Premium dark background.
+- Subtle blue and violet gradients.
+- Modern typography.
+- Clean spacing.
+- Glassmorphism used carefully.
+- Beautiful project cards.
+- Subtle borders and shadows.
+- Smooth hover effects.
+- Professional icons.
+- Elegant animations.
+- Responsive layouts.
+- Consistent visual identity.
+
+Do not overuse gradients, animations, or glowing effects.
+
+IMPORTANT:
+Do not depend on external image files. Create visual elements using SVG, CSS gradients, CSS shapes, and Lucide icons.
+
+Create a custom developer-themed SVG illustration or abstract code-inspired visual for the hero section instead of using stock photos.
+
+---
+
+# 4. NAVIGATION BAR
+
+Create a sticky, professional navigation bar.
+
+Left side:
+ABDUL WALI
+
+Right side:
+- Home
+- About
+- Skills
+- Projects
+- Education
+- Contact
+
+Requirements:
+
+- Smooth scrolling.
+- Active section indication.
+- Responsive mobile navigation.
+- Hamburger menu on mobile.
+- Beautiful hover transitions.
+- Navigation should work correctly.
+
+---
+
+# 5. HERO SECTION
+
+This is the most important section.
+
+Create an impressive first screen that immediately communicates my identity as a developer.
+
+Main content:
+
+ABDUL WALI
+
+Software Engineering Student
+& Flutter Developer
+
+"Turning ideas into practical software solutions."
+
+Supporting text:
+
+"Building applications, exploring new technologies, and solving real-world problems through code."
+
+Include three professional buttons:
+
+1. View My Projects
+2. Download CV
+3. Contact Me
+
+Add technology badges:
+
+Flutter | Dart | C++ | Python | Java | SQL
+
+On the right side:
+
+Create an attractive developer illustration using SVG and CSS.
+
+Possible elements:
+
+- Floating code symbols.
+- Developer terminal window.
+- Programming language icons.
+- Abstract geometric shapes.
+- Subtle animated gradients.
+
+Add a small availability indicator:
+
+"Open to Internship Opportunities"
+
+Do not make it excessively large or distracting.
+
+---
+
+# 6. ABOUT ME SECTION
+
+Section heading:
+
+"About Me"
+
+Subheading:
+
+"A little about my journey."
+
+Content:
+
+"I am Abdul Wali, a Software Engineering student at the Institute of Management Sciences (IMSciences), Peshawar. I am passionate about building software applications and exploring modern technologies.
+
+My development journey includes working with Flutter, Dart, C++, Python, Java, and database technologies. Through academic and personal projects, I have gained practical experience in programming, application development, database management, and problem-solving.
+
+I enjoy learning new technologies, improving my development skills, and working on meaningful projects."
+
+Create a professional layout with:
+
+- About paragraph.
+- Academic information.
+- Developer interests.
+- Technology highlights.
+
+Add four small information cards:
+
+- Degree: BS Software Engineering
+- University: IMSciences
+- Semester: 5th
+- Focus: Mobile & Software Development
+
+Do not invent work experience.
+
+---
+
+# 7. TECHNICAL SKILLS SECTION
+
+Heading:
+
+"Technical Skills"
+
+Description:
+
+"Technologies and tools I use to build and develop software applications."
+
+Organize skills into attractive categories.
+
+PROGRAMMING LANGUAGES:
+- C++
+- Python
+- Dart
+- Java
+- SQL
+
+MOBILE DEVELOPMENT:
+- Flutter
+- Android Development
+- XML
+- Firebase
+
+DATABASE:
+- MySQL
+- SQLite
+
+WEB DEVELOPMENT:
+- HTML
+- CSS
+- Flask
+
+DEVELOPMENT TOOLS:
+- Git
+- GitHub
+- Android Studio
+- MySQL Workbench
+
+Design requirements:
+
+- Attractive skill cards.
+- Professional icons where available.
+- Subtle hover effects.
+- Consistent spacing.
+- Responsive grid.
+
+Do not invent skill proficiency percentages or claim expert-level skills.
+
+---
+
+# 8. FEATURED PROJECTS SECTION
+
+Heading:
+
+"Featured Projects"
+
+Description:
+
+"Some of the academic and personal projects I have worked on."
+
+Create six premium project cards.
+
+Each card must contain:
+
+- Project title.
+- Short professional description.
+- Technology tags.
+- Relevant custom SVG or CSS visual.
+- GitHub button.
+- Hover animation.
+
+PROJECT 1: COUNTRY IMMIGRATION MANAGEMENT SYSTEM
+
+Description:
+
+"A database-driven immigration management system developed as an academic team project. The system manages countries, travelers, visas, ports, border crossings, blacklists, and overstays."
+
+Technologies:
+Python, Flask, MySQL.
+
+GitHub:
+https://github.com/abdulwaliims/country-immigration-system
+
+PROJECT 2: ANDROID TO-DO LIST APPLICATION
+
+Description:
+
+"An Android task management application featuring user authentication, task creation, updating, deletion, and local database storage."
+
+Technologies:
+Java, XML, SQLite, SharedPreferences.
+
+GitHub:
+https://github.com/abdulwaliims/OIBSIP
+
+PROJECT 3: ANDROID CALCULATOR
+
+Description:
+
+"A simple and user-friendly Android calculator application developed to practice Android application development and interface design."
+
+Technologies:
+Java, XML, Android Studio.
+
+GitHub:
+https://github.com/abdulwaliims/OIBSIP
+
+PROJECT 4: GENERAL KNOWLEDGE QUIZ APP
+
+Description:
+
+"An Android quiz application that allows users to answer general knowledge questions and test their knowledge through an interactive interface."
+
+Technologies:
+Java, XML, Android Studio.
+
+GitHub:
+https://github.com/abdulwaliims/OIBSIP
+
+PROJECT 5: WHATSAPP UI CLONE
+
+Description:
+
+"A Flutter-based user interface project inspired by a modern messaging application. Developed to practice Flutter widgets and mobile UI design."
+
+Technologies:
+Flutter, Dart.
+
+GitHub:
+https://github.com/abdulwaliims
+
+PROJECT 6: CALCULATOR UI
+
+Description:
+
+"A calculator interface developed to practice Flutter widgets, layouts, and user interface development."
+
+Technologies:
+Flutter, Dart.
+
+GitHub:
+https://github.com/abdulwaliims
+
+IMPORTANT PROJECT LINK RULES:
+
+- Project 1 links to its specific repository.
+- Projects 2, 3, and 4 all link to the OIBSIP repository.
+- Projects 5 and 6 link to my GitHub profile only.
+- Do not invent individual repositories or live demo URLs.
+- Open external GitHub links in a new tab.
+- Include appropriate rel attributes for external links.
+
+Create attractive project visuals using CSS and SVG. Do not use fake screenshots.
+
+---
+
+# 9. EDUCATION SECTION
+
+Heading:
+
+"My Education"
+
+Create an elegant vertical education timeline.
+
+EDUCATION 1:
+
+Bachelor of Science in Software Engineering
+
+Institute of Management Sciences (IMSciences), Peshawar.
+
+September 2024 – Present.
+
+Currently studying in 5th Semester.
+
+EDUCATION 2:
+
+Diploma in Information Technology (DIT)
+
+Government College of Management Sciences, Ghalanai, District Mohmand.
+
+Present education details in a clean and professional timeline.
+
+---
+
+# 10. CERTIFICATIONS SECTION
+
+Heading:
+
+"Certifications & Learning"
+
+Create professional certification cards.
+
+CERTIFICATION 1:
+
+Build a Mobile App with Firebase
+
+Provider: Scrimba
+
+Platform: Coursera
+
+CERTIFICATION 2:
+
+Flutter and Dart Learning / Certification
+
+Platform: Coursera
+
+Design requirements:
+
+- Certificate-style cards.
+- Provider information.
+- Technology labels.
+- Professional icons.
+
+Do not invent certificate IDs or verification URLs.
+
+---
+
+# 11. GITHUB SECTION
+
+Heading:
+
+"Explore My GitHub"
+
+Description:
+
+"I enjoy building projects, experimenting with technologies, and continuously improving my programming skills."
+
+GitHub profile:
+
+https://github.com/abdulwaliims
+
+Create:
+
+- GitHub profile card.
+- GitHub icon.
+- Visit GitHub Profile button.
+- Featured repository links.
+
+IMPORTANT:
+
+- Do not call the GitHub API.
+- Use manually configured project information.
+- Do not fabricate contribution graphs.
+- Do not invent stars, followers, repository counts, or statistics.
+
+---
+
+# 12. CONTACT SECTION
+
+Heading:
+
+"Let's Build Something Together"
+
+Description:
+
+"I am open to software engineering internships, Flutter development opportunities, freelance projects, and collaborations. Feel free to connect with me."
+
+Display:
+
+Email:
+aw627254@gmail.com
+
+LinkedIn:
+https://linkedin.com/in/abdul-wali-40a56b385
+
+GitHub:
+https://github.com/abdulwaliims
+
+Create a professional contact form with:
+
+- Full Name
+- Email Address
+- Subject
+- Message
+- Send Message button
+
+FORM REQUIREMENTS:
+
+- Client-side validation only.
+- Validate required fields.
+- Validate email format.
+- Show understandable error messages.
+- Prevent empty submissions.
+- Do not pretend that an email was sent.
+- Do not show a fake successful submission message.
+
+Display this exact visible notice:
+
+"Form is not yet connected to an email service."
+
+Add a clearly commented integration point for future EmailJS integration.
+
+Do not require API keys or paid services to run the website.
+
+---
+
+# 13. DOWNLOAD CV BUTTON
+
+Add a Download CV button in the hero section.
+
+Required file:
+
+public/cv/AbdulWali_CV.pdf
+
+Correct browser URL:
+
+/cv/AbdulWali_CV.pdf
+
+Requirements:
+
+- Download the actual PDF when available.
+- If the file does not exist, disable the button.
+- Show a tooltip explaining that the CV is not available yet.
+- Never generate a fake CV.
+- Explain in README how I can add my CV later.
+
+---
+
+# 14. FOOTER
+
+Create a premium footer.
+
+Display:
+
+ABDUL WALI
+
+Software Engineering Student | Flutter Developer
+
+"Designed with passion and built with code."
+
+Include:
+
+- GitHub.
+- LinkedIn.
+- Email.
+- Copyright year generated dynamically.
+- Back to top button.
+
+---
+
+# 15. ANIMATIONS AND INTERACTIONS
+
+Use Framer Motion for subtle professional animations.
+
+Implement:
+
+- Smooth section reveal.
+- Hero entrance animation.
+- Project card hover effects.
+- Skill card hover effects.
+- Button transitions.
+- Subtle floating elements.
+- Navigation transitions.
+
+Requirements:
+
+- Keep animations smooth.
+- Avoid unnecessary motion.
+- Respect prefers-reduced-motion.
+- Do not sacrifice performance.
+
+---
+
+# 16. SEO AND ACCESSIBILITY
+
+Implement:
+
+- Professional page title.
+- Meta description.
+- Open Graph metadata.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Accessible buttons.
+- Accessible navigation.
+- Keyboard-friendly interactions.
+- Visible focus states.
+- Appropriate alt text where applicable.
+- Favicon using a custom SVG.
+
+Suggested page title:
+
+"Abdul Wali | Software Engineering Student & Flutter Developer"
+
+Suggested description:
+
+"Explore Abdul Wali's developer portfolio, featuring Flutter development, software engineering projects, programming skills, and academic work."
+
+---
+
+# 17. RESPONSIVE DESIGN
+
+The website must look excellent on:
+
+- Mobile phones.
+- Tablets.
+- Laptops.
+- Desktop monitors.
+
+Test these exact viewport widths:
+
+375px — Mobile.
+
+768px — Tablet.
+
+1440px — Desktop.
+
+Check:
+
+- Navigation.
+- Hero layout.
+- Text wrapping.
+- Project grids.
+- Skill cards.
+- Contact form.
+- Footer.
+- Horizontal overflow.
+
+There must be no unwanted horizontal scrolling.
+
+---
+
+# 18. REPLIT-SPECIFIC DEVELOPMENT REQUIREMENTS
+
+Use:
+
+- Vite + React 18 + TypeScript.
+- Tailwind CSS v3.
+- Framer Motion.
+- Lucide React.
+
+Do not use:
+
+- Next.js.
+- SSR.
+- External image files.
+- GitHub API.
+- Unnecessary backend services.
+
+All visual elements must use SVG, CSS gradients, CSS shapes, and Lucide icons.
+
+Keep the application easy to maintain and deploy.
+
+---
+
+# 19. DEVELOPMENT IN FOUR PHASES
+
+Build the portfolio in four organized phases.
+
+PHASE 1: FOUNDATION AND HERO
+
+- Initialize the project.
+- Install dependencies.
+- Configure Tailwind CSS.
+- Create the color and typography system.
+- Build navigation.
+- Build the hero section.
+- Create responsive mobile navigation.
+
+PHASE 2: PERSONAL INFORMATION
+
+- About Me.
+- Technical Skills.
+- Education.
+- Certifications.
+
+PHASE 3: PROJECTS AND CONTACT
+
+- Featured Projects.
+- GitHub Section.
+- Contact Form.
+- Footer.
+- CV download functionality.
+
+PHASE 4: FINAL POLISH AND TESTING
+
+- Framer Motion animations.
+- Responsive improvements.
+- SEO.
+- Accessibility.
+- Performance optimization.
+- Final build verification.
+- README documentation.
+
+IMPORTANT:
+
+Do not unnecessarily rebuild completed phases.
+
+Maintain working code throughout development.
+
+Prioritize completing the entire website before adding unnecessary features.
+
+---
+
+# 20. README.md
+
+Create a professional README.md containing:
+
+1. Project overview.
+2. Portfolio features.
+3. Technologies used.
+4. Project folder structure.
+5. Installation instructions.
+6. How to run locally.
+7. How to run the production build.
+8. How to deploy using Replit Deployments.
+9. How to add or replace the CV PDF.
+10. How to connect EmailJS in the future.
+
+Include the exact commands:
+
+npm install
+
+npm run dev
+
+npm run build
+
+---
+
+# 21. FINAL TESTING AND VERIFICATION
+
+Before declaring the project complete:
+
+1. Run npm install.
+2. Run npm run build.
+3. Fix every build error.
+4. Verify all internal navigation links.
+5. Verify all external GitHub links.
+6. Verify LinkedIn and email links.
+7. Test all buttons.
+8. Test contact form validation.
+9. Check CV button behavior.
+10. Test responsiveness at 375px, 768px, and 1440px.
+11. Check for horizontal scrolling.
+12. Check browser console errors.
+13. Check accessibility and keyboard navigation.
+14. Confirm Replit deployment instructions.
+
+Do not claim that a test passed unless you actually performed it.
+
+---
+
+# 22. FINAL DELIVERY REPORT
+
+After completing the website, provide a concise report containing:
+
+- Project completion status.
+- Features implemented.
+- Technology stack.
+- Build verification result.
+- Internal and external link testing result.
+- Mobile testing results at 375px, 768px, and 1440px.
+- Any missing files or integrations.
+- Instructions to deploy on Replit.
+- Instructions to export and back up the source code to GitHub.
+
+# FINAL INSTRUCTION
+
+Build a complete, visually impressive, premium-quality professional developer portfolio for Abdul Wali.
+
+The website must be:
+
+- Modern.
+- Professional.
+- Responsive.
+- Fast.
+- Accessible.
+- Easy to maintain.
+- Ready for deployment.
+
+Focus on quality, design consistency, and real functionality.
+
+Do not stop after creating the hero section or a basic template.
+
+Complete all sections and verify the final application before reporting completion.
+
+Start with Phase 1 and proceed through all four phases. Make sensible design decisions independently without repeatedly asking me for approval.

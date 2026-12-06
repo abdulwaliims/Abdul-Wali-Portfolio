@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: dark; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-ink font-sans text-fg antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  ::selection { background: rgba(99, 102, 241, 0.45); color: #fff; }
+  :focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .glass { background: rgba(17, 17, 26, 0.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .card { @apply rounded-2xl border border-line bg-ink-card; }
+  .eyebrow { @apply font-mono text-[11px] uppercase tracking-[0.22em] text-cyan; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-medium transition-all duration-200; }
+  .btn-primary { @apply btn bg-indigo text-white shadow-[0_8px_30px_-10px_rgba(99,102,241,0.8)] hover:-translate-y-0.5 hover:bg-indigo-soft; }
+  .btn-ghost { @apply btn border border-line bg-white/[0.03] text-fg hover:-translate-y-0.5 hover:border-indigo/50 hover:bg-indigo/10; }
+  .chip { @apply inline-flex items-center rounded-md border border-line bg-white/[0.03] px-2.5 py-1 font-mono text-[11px] text-fg-muted; }
+  .field { @apply w-full rounded-xl border border-line bg-ink px-4 py-3 text-sm text-fg placeholder:text-fg-dim transition-colors focus:border-indigo focus:outline-none focus:ring-2 focus:ring-indigo/30; }
+}
+
+/* Fixed grain + grid, decorative only */
+.backdrop::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 80%);
+}
+.backdrop::after {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@keyframes blink { 50% { opacity: 0; } }
+.caret { animation: blink 1.05s steps(1) infinite; }
+@keyframes ping-soft { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(2.4); opacity: 0; } }
+.ping-soft { animation: ping-soft 2s cubic-bezier(0,0,.2,1) infinite; }
