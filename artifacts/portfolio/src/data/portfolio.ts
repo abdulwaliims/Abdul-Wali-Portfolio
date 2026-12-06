@@ -9,7 +9,7 @@ export const profile = {
   location: 'Peshawar, Pakistan',
   github: 'https://github.com/abdulwaliims',
   linkedin: 'https://linkedin.com/in/abdul-wali-40a56b385',
-  email: 'aw627254@gmail.com',
+  email: 'abdul.wali6272@gmail.com',
   introduction:
     'I am a Software Engineering student at the Institute of Management Sciences, Peshawar, with a strong interest in mobile application development and software engineering. I work with Flutter, Dart, C++, Python, Java, and SQL. I enjoy building practical applications, solving programming problems, and continuously improving my development skills. I am currently looking for opportunities to learn, collaborate, and contribute to real-world software projects.',
 };

@@ -53,9 +53,9 @@ The 15px difference is the testing browser's vertical scrollbar. After fixing th
 5. Keyboard menu selection could leave focus on BODY. It now focuses the selected section; Escape restores focus to the toggle. Both behaviors passed the targeted browser confirmation.
 6. The decorative terminal chip could cover code text. Repositioned only that chip below the editor text; desktop screenshot showed it below the panel.
 
-## Content discrepancy requiring the owner's decision
+## Email consistency update
 
-The supplied CV lists a different email address from the original portfolio brief and site. Neither address was silently changed. The PDF was not rewritten.
+The owner supplied a new professional email after the QA review. The shared portfolio contact address has been updated, covering the Contact section, footer, all mailto links and the form's not-sent message. The supplied CV already contains that same address, so its bytes and formatting were left unchanged.
 
 ## Limits and checks not claimed
 
