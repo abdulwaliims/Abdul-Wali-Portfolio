@@ -18,7 +18,7 @@ function App() {
           Skip to content
         </a>
         <Navbar />
-        <main id="main" className="relative z-10">
+        <main id="main" tabIndex={-1} className="relative z-10 focus:outline-none">
           <Hero />
           <About />
           <Skills />

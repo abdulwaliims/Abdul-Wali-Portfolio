@@ -8,7 +8,7 @@ A responsive, frontend-only professional portfolio for Abdul Wali, a Software En
 - Custom CSS/SVG code-editor hero and six illustrated project cards.
 - About, categorized skills, education timeline, certifications and GitHub links.
 - Accessible, client-validated contact form that **does not send email**.
-- Real-PDF availability check and safely disabled CV download until supplied.
+- Download of the supplied original CV, with a safe disabled state if the PDF is removed.
 - Subtle Framer Motion animations with reduced-motion support.
 - Semantic landmarks, labelled inputs, keyboard focus styles, skip link and SVG favicon.
 - Static title, description, Open Graph and Twitter metadata.
@@ -22,7 +22,7 @@ Vite 6, React 18, TypeScript, Tailwind CSS 3, Framer Motion and Lucide React. In
 ```text
 portfolio/
 ├── public/
-│   ├── cv/                 # Add AbdulWali_CV.pdf here
+│   ├── cv/                 # Original supplied AbdulWali_CV.pdf
 │   └── favicon.svg
 ├── src/
 │   ├── components/         # Shared navigation, links, illustrations and controls
@@ -84,7 +84,9 @@ No secrets or email service are needed to publish. The existing API server and m
 
 If deploying the extracted standalone directory instead, use `npm run build` and public directory `dist/public`.
 
-## Add or replace the CV
+## Supplied CV and future replacements
+
+The original uploaded CV is included unchanged as `public/cv/AbdulWali_CV.pdf`. The download button enables when the server confirms the PDF is available.
 
 1. Upload your actual CV PDF to `public/cv/AbdulWali_CV.pdf` inside this app.
 2. Keep the capitalization exactly as shown.

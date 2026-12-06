@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { navItems } from '@/data/portfolio';
@@ -9,6 +9,7 @@ const ids = navItems.map((n) => n.id);
 export function Navbar() {
   const active = useActiveSection(ids);
   const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -20,7 +21,12 @@ export function Navbar() {
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setOpen(false);
+        menuButton.current?.focus();
+      }
+    };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
@@ -52,6 +58,7 @@ export function Navbar() {
         </ul>
 
         <button
+          ref={menuButton}
           type="button"
           className="grid h-10 w-10 place-items-center rounded-lg border border-line text-fg md:hidden"
           aria-expanded={open}
@@ -79,7 +86,14 @@ export function Navbar() {
                 <li key={item.id}>
                   <a
                     href={`#${item.id}`}
-                    onClick={() => setOpen(false)}
+                    onClick={() => {
+                      setOpen(false);
+                      const section = document.getElementById(item.id);
+                      if (section) {
+                        section.tabIndex = -1;
+                        section.focus({ preventScroll: true });
+                      }
+                    }}
                     aria-current={active === item.id ? 'true' : undefined}
                     className={`flex items-center justify-between rounded-lg px-3 py-3 font-display text-lg ${active === item.id ? 'bg-indigo/10 text-fg' : 'text-fg-muted'}`}
                     data-testid={`link-mobile-${item.id}`}

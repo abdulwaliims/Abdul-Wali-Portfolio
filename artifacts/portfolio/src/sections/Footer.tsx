@@ -7,6 +7,7 @@ export function Footer() {
   const year = new Date().getFullYear();
   const toTop = () => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.history.replaceState(window.history.state, '', '#home');
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
     document.getElementById('hero-title')?.focus({ preventScroll: true });
   };

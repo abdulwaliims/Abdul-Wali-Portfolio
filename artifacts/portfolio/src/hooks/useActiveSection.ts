@@ -7,9 +7,10 @@ export function useActiveSection(ids: readonly string[]) {
     const onScroll = () => {
       const probe = window.innerHeight * 0.35;
       let current = ids[0];
-      for (const id of ids) {
-        const el = document.getElementById(id);
-        if (el && el.getBoundingClientRect().top <= probe) current = id;
+      // Include sections without a menu item so a preceding item is not
+      // incorrectly highlighted while the visitor reads Certifications/GitHub.
+      for (const el of document.querySelectorAll<HTMLElement>('main section[id]')) {
+        if (el.getBoundingClientRect().top <= probe) current = el.id;
       }
       if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = ids[ids.length - 1];
       setActive(current);

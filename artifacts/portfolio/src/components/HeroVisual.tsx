@@ -49,7 +49,7 @@ export function HeroVisual() {
           <span className="h-2.5 w-2.5 rounded-full bg-cyan/70" />
           <span className="ml-3 font-mono text-[10px] text-fg-dim">lib/developer.dart</span>
         </div>
-        <pre className="overflow-hidden px-4 py-4 font-mono text-[10px] leading-[1.75] sm:text-[11.5px]">
+        <pre className="overflow-hidden px-4 py-4 font-mono text-[8px] leading-[1.75] min-[400px]:text-[10px] sm:text-[11.5px]">
           {lines.map((ln, i) => (
             <motion.div key={i} className="flex whitespace-pre" initial={{ opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.5 + i * 0.07 }}>
               <span className="mr-3 w-4 select-none text-right text-fg-dim/60">{i + 1}</span>
@@ -78,7 +78,7 @@ export function HeroVisual() {
       {/* floating symbols */}
       <motion.span {...float(0.7, 12)} className="absolute right-[6%] top-[6%] rounded-lg border border-line bg-ink-card px-2.5 py-1.5 font-mono text-sm text-cyan">{'</>'}</motion.span>
       <motion.span {...float(2.2, 10)} className="absolute bottom-[14%] left-[2%] rounded-lg border border-line bg-ink-card px-2.5 py-1.5 font-mono text-sm text-indigo-soft">{'{ }'}</motion.span>
-      <motion.div {...float(1.1, 7)} className="absolute bottom-[30%] left-[30%] rounded-lg border border-line bg-ink-card/95 px-3 py-2 font-mono text-[10px] text-fg-muted sm:text-[11px]">
+      <motion.div {...float(1.1, 7)} className="absolute bottom-[10%] left-[20%] rounded-lg border border-line bg-ink-card/95 px-3 py-2 font-mono text-[10px] text-fg-muted sm:text-[11px]">
         <span className="text-cyan">$</span> flutter run <span className="text-indigo-soft">--release</span>
       </motion.div>
     </div>
