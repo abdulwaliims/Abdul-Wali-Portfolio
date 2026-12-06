@@ -1,5 +1,26 @@
 # Final pre-publishing QA report
 
+## Latest content-improvement verification
+
+Completed after the owner requested the CGPA, Python Programmer title, richer project descriptions, photo placeholder and optional certificate links:
+
+- `npm --prefix artifacts/portfolio run build`: passed.
+- Portfolio TypeScript check: passed.
+- Rendered-state assertions: exact hero title, CGPA, 5th Semester, honest placeholder, all six unchanged project destinations and correct email links passed.
+- Certificate fixtures (in memory only, never saved to the website): the action rendered with a configured HTTP(S) verification URL and stayed hidden with null, empty or unsafe-scheme values. Actual certification URLs remain null.
+- Photo replacement markup: a configured local path renders an image with the intended alt text. No actual photo was supplied, so current UI remains an explicitly labelled icon placeholder.
+- External HTTP checks: supplied GitHub profile, immigration repository, OIBSIP repository and LinkedIn URL each returned HTTP 200.
+- Served CV SHA-256 matched the original PDF; browser download-link click left the page unchanged. OS-level file saving was not observable.
+- Browser checked the updated hero, About placeholder, CGPA, six project cards, certification actions, email destinations and disconnected-form notice.
+- Browser recorded the correct `mailto:` click using a capture listener that prevented external navigation. Default OS mail-client launch was not tested.
+- Viewports 375 / 768 / 1440 had document/body scroll widths of 360 / 753 / 1425 respectively, matching available client widths with the vertical scrollbar. Programmatic scans found no visible text outside the viewport.
+- Mobile/tablet/desktop hero screenshots and mobile About/Education screenshots were inspected. The browser did not visually scroll every section at every width; whole-document checks were programmatic plus spot screenshots.
+- Desktop About and mobile Education navigation worked, and a keyboard-focused link showed a visible cyan outline. This was not another full navigation/tab-order suite.
+- No portfolio browser errors were captured.
+- Minor remaining decorative observation: the mobile code illustration has a small glyph overlap; no text-content overflow or blocking interaction issue was found.
+
+Photo-replacement and certificate-link setup instructions are in the README. No real photo or verification URLs were supplied, so neither was invented.
+
 ## Result
 
 The portfolio passed the full-page browser review and the targeted confirmations of the issues fixed during QA. No blocking application defect remains in the tested flows. The original visual design, six navigation labels, content and project destinations were preserved.

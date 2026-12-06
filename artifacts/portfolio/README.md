@@ -124,6 +124,20 @@ Edit `src/data/portfolio.ts` for the profile and project information. Project li
 
 External web links open in a new tab with `noopener noreferrer`. Email uses `mailto:`. Do not replace these with invented repositories or demo links.
 
+### Replace the profile-photo placeholder
+
+The About section deliberately shows a labelled icon placeholder, not a generated or stock photograph.
+
+1. Add your actual photo to `public/profile/abdul-wali.jpg` (or another filename).
+2. Set `profilePhoto.src` in `src/data/portfolio.ts` to `profile/abdul-wali.jpg` without the `public/` prefix.
+3. Keep or update its descriptive `alt` text, refresh the preview, then republish.
+
+The existing frame crops the image with `object-fit: cover` without changing the surrounding layout. Leave `src: null` to retain the placeholder. If a configured file fails to load, the card explicitly shows that the photo could not be loaded.
+
+### Add certificate verification links
+
+Each certification has a `verificationUrl` field in `src/data/portfolio.ts`, initially `null`. Replace it only with the actual provider-issued HTTP(S) verification URL. A verification action renders only when a nonempty HTTP(S) URL is configured; no placeholder button, fabricated credential or certificate ID is shown.
+
 ## Export and source-code backup to GitHub
 
 For the entire Replit repository, use the Git/version-control panel to connect a GitHub repository, review changes, commit, and push. Publishing a website is separate from pushing its source.

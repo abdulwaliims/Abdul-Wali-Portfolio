@@ -26,6 +26,7 @@ export function Education() {
                     <h3 className="mt-3 text-xl font-semibold text-fg md:text-2xl">{e.degree}</h3>
                     <p className="mt-1.5 text-fg-muted">{e.school}</p>
                     {e.detail && <p className="mt-4 text-sm text-fg">{e.detail}</p>}
+                    {e.cgpa && <p className="mt-2 text-sm text-fg"><span className="text-fg-muted">Current CGPA:</span> {e.cgpa}</p>}
                   </div>
                 </Reveal>
               </li>

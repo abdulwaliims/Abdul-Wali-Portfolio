@@ -1,17 +1,25 @@
 export const profile = {
   name: 'Abdul Wali',
-  title: 'Software Engineering Student | Flutter Developer | Programmer',
+  title: 'Software Engineering Student | Flutter Developer | Python Programmer',
   tagline: 'Turning ideas into practical software solutions.',
   supporting: 'Building applications, exploring new technologies, and solving real-world problems through code.',
   university: 'Institute of Management Sciences (IMSciences), Peshawar, Pakistan',
   degree: 'Bachelor of Science in Software Engineering',
   semester: '5th Semester',
+  cgpa: '3.74 / 4.00',
   location: 'Peshawar, Pakistan',
   github: 'https://github.com/abdulwaliims',
   linkedin: 'https://linkedin.com/in/abdul-wali-40a56b385',
   email: 'abdul.wali6272@gmail.com',
   introduction:
     'I am a Software Engineering student at the Institute of Management Sciences, Peshawar, with a strong interest in mobile application development and software engineering. I work with Flutter, Dart, C++, Python, Java, and SQL. I enjoy building practical applications, solving programming problems, and continuously improving my development skills. I am currently looking for opportunities to learn, collaborate, and contribute to real-world software projects.',
+};
+
+// Add your actual image to public/profile/ and set src to its relative path.
+// Example path: profile/abdul-wali.jpg. Leave null to show the honest placeholder.
+export const profilePhoto: { src: string | null; alt: string } = {
+  src: null,
+  alt: 'Portrait of Abdul Wali',
 };
 
 export const heroBadges = ['Flutter', 'Dart', 'C++', 'Python', 'Java', 'SQL'];
@@ -62,32 +70,32 @@ export const projects: {
 }[] = [
   {
     id: 'immigration', title: 'Country Immigration Management System', category: 'Academic team project',
-    description: 'A database-driven immigration management system developed as an academic team project. The system manages countries, travelers, visas, ports, border crossings, blacklists, and overstays.',
+    description: 'An academic team project built with Python, Flask, and MySQL. The database schema models countries, travelers, visas, ports, and border crossings, with records for blacklists and overstays. Flask connects the application to the MySQL database.',
     tech: ['Python', 'Flask', 'MySQL'], url: 'https://github.com/abdulwaliims/country-immigration-system', linkKind: 'repo', visual: 'immigration',
   },
   {
     id: 'todo', title: 'Android To-Do List Application', category: 'Android',
-    description: 'An Android task management application featuring user authentication, task creation, updating, deletion, and local database storage.',
+    description: 'An Android task manager implemented in Java with XML layouts. Supports user authentication and task creation, editing, and deletion, using SQLite for local task storage and SharedPreferences for application preferences.',
     tech: ['Java', 'XML', 'SQLite', 'SharedPreferences'], url: 'https://github.com/abdulwaliims/OIBSIP', linkKind: 'oibsip', visual: 'todo',
   },
   {
     id: 'calculator', title: 'Android Calculator', category: 'Android',
-    description: 'A simple and user-friendly Android calculator application developed to practice Android application development and interface design.',
+    description: 'A Java-based Android calculator developed in Android Studio, with an XML-defined interface. Combines calculator input and arithmetic operations with a mobile layout to practice Android application logic and interface design.',
     tech: ['Java', 'XML', 'Android Studio'], url: 'https://github.com/abdulwaliims/OIBSIP', linkKind: 'oibsip', visual: 'calculator',
   },
   {
     id: 'quiz', title: 'General Knowledge Quiz App', category: 'Android',
-    description: 'An Android quiz application that allows users to answer general knowledge questions and test their knowledge through an interactive interface.',
+    description: 'An Android general knowledge quiz built in Java with XML layouts in Android Studio. Presents questions and answer choices through an interactive mobile interface, connecting user input with the quiz flow.',
     tech: ['Java', 'XML', 'Android Studio'], url: 'https://github.com/abdulwaliims/OIBSIP', linkKind: 'oibsip', visual: 'quiz',
   },
   {
     id: 'whatsapp', title: 'WhatsApp UI Clone', category: 'Flutter',
-    description: 'A Flutter-based user interface project inspired by a modern messaging application. Developed to practice Flutter widgets and mobile UI design.',
+    description: 'A messaging-inspired interface built with Flutter and Dart. Uses reusable widgets, custom screen layouts, and navigation to practice responsive mobile UI composition. This is a UI project, not a live messaging service.',
     tech: ['Flutter', 'Dart'], url: 'https://github.com/abdulwaliims', linkKind: 'profile', visual: 'chat',
   },
   {
     id: 'calculator-ui', title: 'Calculator UI', category: 'Flutter',
-    description: 'A calculator interface developed to practice Flutter widgets, layouts, and user interface development.',
+    description: 'A calculator interface built with Flutter and Dart, composing the display and keypad with Flutter widgets. Focuses on layout structure, widget reuse, and mobile interface styling rather than a backend or database.',
     tech: ['Flutter', 'Dart'], url: 'https://github.com/abdulwaliims', linkKind: 'profile', visual: 'flutter-calc',
   },
 ];
@@ -104,6 +112,7 @@ export const education = [
     school: 'Institute of Management Sciences (IMSciences), Peshawar',
     period: 'September 2024 – Present',
     detail: 'Currently studying in 5th Semester.',
+    cgpa: profile.cgpa,
     current: true,
   },
   {
@@ -111,13 +120,17 @@ export const education = [
     school: 'Government College of Management Sciences, Ghalanai, District Mohmand',
     period: null,
     detail: null,
+    cgpa: null,
     current: false,
   },
 ];
 
-export const certifications = [
-  { title: 'Build a Mobile App with Firebase', provider: 'Scrimba', platform: 'Coursera', tags: ['Firebase', 'Mobile'] },
-  { title: 'Flutter and Dart Learning / Certification', provider: null, platform: 'Coursera', tags: ['Flutter', 'Dart'] },
+export const certifications: {
+  title: string; provider: string | null; platform: string; tags: string[];
+  verificationUrl: string | null;
+}[] = [
+  { title: 'Build a Mobile App with Firebase', provider: 'Scrimba', platform: 'Coursera', tags: ['Firebase', 'Mobile'], verificationUrl: null },
+  { title: 'Flutter and Dart Learning / Certification', provider: null, platform: 'Coursera', tags: ['Flutter', 'Dart'], verificationUrl: null },
 ];
 
 export const featuredRepos = [

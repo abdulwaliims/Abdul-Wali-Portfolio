@@ -1,7 +1,8 @@
-import { Award } from 'lucide-react';
+import { Award, ArrowUpRight } from 'lucide-react';
 import { certifications } from '@/data/portfolio';
 import { Reveal } from '@/components/Reveal';
 import { SectionHeading } from '@/components/SectionHeading';
+import { ExternalLink } from '@/components/ExternalLink';
 
 export function Certifications() {
   return (
@@ -25,6 +26,15 @@ export function Certifications() {
                     <div><dt className="text-fg-dim">Platform</dt><dd className="mt-0.5 text-fg">{c.platform}</dd></div>
                   </dl>
                   <ul className="mt-5 flex flex-wrap gap-1.5">{c.tags.map((t) => <li key={t} className="chip">{t}</li>)}</ul>
+                  {c.verificationUrl && /^https?:\/\/\S+$/i.test(c.verificationUrl) && (
+                    <ExternalLink
+                      href={c.verificationUrl}
+                      className="btn-ghost mt-5"
+                      aria-label={`Verify ${c.title} (opens in a new tab)`}
+                    >
+                      Verify certificate <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                    </ExternalLink>
+                  )}
                 </div>
               </article>
             </Reveal>

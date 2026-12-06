@@ -2,6 +2,7 @@ import { BookOpen, Building2, GraduationCap, Smartphone, Check } from 'lucide-re
 import { aboutCards, aboutParagraphs, heroBadges, interests, profile } from '@/data/portfolio';
 import { Reveal } from '@/components/Reveal';
 import { SectionHeading } from '@/components/SectionHeading';
+import { ProfilePhoto } from '@/components/ProfilePhoto';
 
 const cardIcons = [GraduationCap, Building2, BookOpen, Smartphone];
 
@@ -25,11 +26,13 @@ export function About() {
                 <dt className="text-fg-dim">Degree</dt><dd className="text-fg">{profile.degree}</dd>
                 <dt className="text-fg-dim">University</dt><dd className="text-fg">{profile.university}</dd>
                 <dt className="text-fg-dim">Current</dt><dd className="text-fg">{profile.semester}</dd>
+                <dt className="text-fg-dim">CGPA</dt><dd className="text-fg">{profile.cgpa}</dd>
               </dl>
             </div>
           </Reveal>
 
           <div className="space-y-6">
+            <Reveal><ProfilePhoto /></Reveal>
             <div className="grid grid-cols-2 gap-3">
               {aboutCards.map((c, i) => {
                 const Icon = cardIcons[i];

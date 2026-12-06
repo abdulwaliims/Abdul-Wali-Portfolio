@@ -12,6 +12,7 @@ A frontend-only professional portfolio showcasing Abdul Wali's software engineer
 
 ## Product constraints
 
+- Preserve the existing dark indigo/cyan visual design, layout, animations and responsiveness; make scoped changes rather than redesigning.
 - Use React 18, Vite, TypeScript, Tailwind CSS v3, Framer Motion and Lucide.
 - No backend, GitHub API, paid service or external image dependency is needed.
 - Use only supplied professional information; never fabricate experience, achievements, statistics or repositories.

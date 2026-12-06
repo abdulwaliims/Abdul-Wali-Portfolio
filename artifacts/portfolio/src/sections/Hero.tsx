@@ -33,7 +33,7 @@ export function Hero() {
           </motion.h1>
 
           <motion.p {...up(0.22)} className="mt-6 font-display text-xl font-medium leading-snug text-fg sm:text-2xl">
-            Software Engineering Student<br className="hidden sm:block" /> <span className="text-fg-muted">&amp;</span> Flutter Developer
+            {profile.title}
           </motion.p>
 
           <motion.blockquote {...up(0.3)} className="mt-6 border-l-2 border-cyan pl-4 text-lg text-fg">
